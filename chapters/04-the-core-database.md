@@ -70,7 +70,7 @@ One rented server with four processor cores (Intel Xeon, 2.3 GHz, with built-in 
 
 The ledger is not the slow part. Checking signatures is, but many servers can share that work. The processor matters a lot: on an older server, an earlier version saved 145,000 payments per second.
 
-Copies on other servers will make each payment slower. We have not measured that yet, and we have not measured energy.
+Copies on other servers make each payment slower. Chapter 6 shows how much. We have not measured energy yet.
 
 ### Why we built our own
 

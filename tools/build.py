@@ -147,7 +147,7 @@ figure{margin:3.8mm 0 4.2mm;break-inside:avoid}figcaption{font:500 8.8pt/1.38 Br
 .rings svg{width:92%;margin:auto}.doors svg{width:86%;margin:auto}.link svg,.owners svg{width:90%;margin:auto}.rules svg{width:78%;margin:auto}.freeze svg{width:86%;margin:auto}.cost svg{width:88%;margin:auto}
 table{border-collapse:collapse;width:100%!important;font:500 8.9pt/1.35 Bri;margin:3mm 0 4.5mm;break-inside:avoid}col{width:auto!important}
 th{text-align:left;font-weight:700;border-bottom:1.6pt solid var(--c);padding:1.4mm 2.2mm 1.4mm 0;color:#16324A}td{border-bottom:.5pt solid #D5DEE5;padding:1.5mm 2.2mm 1.5mm 0;vertical-align:top}td:first-child{font-weight:700;color:#16324A}
-.appx table{break-inside:auto;font-size:8.5pt}.appx tr{break-inside:avoid}.appx thead{display:table-header-group}.appx td{overflow-wrap:anywhere;padding-block:.45mm}.appx td:first-child{white-space:nowrap;padding-right:5mm}
+.appx table{break-inside:auto;font-size:8.5pt}.appx tr{break-inside:avoid}.appx thead{display:table-header-group}.appx td{overflow-wrap:anywhere;padding-block:.25mm}.appx tr{line-height:1.25}.appx td:first-child{white-space:nowrap;padding-right:5mm}
 pre{font:400 6.7pt/1.4 'JetBrains Mono','DejaVu Sans Mono',monospace;font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0;background:#F2F5F8;border-radius:2mm;padding:3.5mm 4mm;margin:3mm 0;white-space:pre-wrap;box-decoration-break:clone}
 pre code{font:inherit}
 .front{page:front;break-before:page}

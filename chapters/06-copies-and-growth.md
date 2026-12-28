@@ -18,14 +18,14 @@ One server can break. So the same ledger lives on seven servers in several place
 
 ## How it is built
 
-This part is designed but not yet built. The first software has one copy.
+The five copies in the country are built and tested. The two copies abroad, the Global level and splitting into shards are designed but not yet built.
 
 ### Making a payment final
 
 Five copies are in the country, in at least three places. Two are abroad. The copies abroad are encrypted, so the people who keep them can't read them.
 
 1. One copy is the leader. It puts the payments in order and sends them to the others.
-2. Each copy checks that the new group fits its last hash. If not, it asks for the missing part.
+2. Each copy checks that the new group fits its last hash. If not, it asks for the missing part. Then it carries out every order again and compares the result.
 3. When three of the five copies in the country have saved it, the payment is final.
 4. The other copies follow right after.
 
@@ -49,9 +49,23 @@ You choose the level for each payment. The receiver can see your choice.
 
 Stopping is a choice. A payment that waits is annoying. Two different histories would destroy trust.
 
+Time matters too, because each order has a time limit. So a server whose clock is more than 5 seconds wrong can't lead.
+
+### What we measured with five copies
+
+All five servers ran on one rented machine with four processor cores (Intel Xeon, 2.3 GHz). We added the distance with software. Servers in different cities are not tested yet.
+
+| Test | Result |
+| --- | --- |
+| Five copies, no distance | About 30,000 payments per second |
+| One payment, no distance | 0.5 milliseconds |
+| Five copies, 20 milliseconds there and back | 21,000 to 31,000 payments per second |
+| One payment, 20 milliseconds there and back | 22 milliseconds |
+| The leader crashes | The next payment works after 1.2 to 1.6 seconds |
+
 ### Splitting a full shard
 
-We plan with 50,000 payments per second for one shard, because the copies take time. A payment between two shards takes about twice the work. A **zone map** says where each account lives.
+We plan with 50,000 payments per second for one shard. In our test, five servers shared one machine and reached about 30,000. We expect more when each server has its own machine, but we must still measure it. A payment between two shards takes about twice the work. A **zone map** says where each account lives.
 
 ![Growing by splitting. The zone map says where each account lives. Very large receivers are spread out.](../figures/shards.png)
 

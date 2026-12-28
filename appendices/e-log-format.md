@@ -55,7 +55,7 @@ These 24 events are a good start. Version 0.1 of the software uses them. The lev
 | A3005 | One app sends too many requests | Warning |
 | A3006 | The daily fee run did not finish | Error |
 
-## More codes in software version 0.1
+## More codes in the software
 
 | Code | What happened |
 | --- | --- |
@@ -69,6 +69,11 @@ These 24 events are a good start. Version 0.1 of the software uses them. The lev
 | D2011 | A checkpoint could not be written |
 | D2012 | Saving a group took more than one second |
 | D2013 | A stored line could not be read |
+| D2017 | The leader can't reach enough copies and stops leading |
+| D2018 | Groups that were never confirmed were removed from this copy |
+| D2019 | The clock of this server or another one is wrong |
+| D2020 | The leader's group gives a different result here, so this copy stops |
+| D2021 | A copy has a different history and is left out |
 | A3007, A3008 | Server started, stopped |
 | A3009 | Demonstration mode is on |
 | A3010 | A request could not be read |

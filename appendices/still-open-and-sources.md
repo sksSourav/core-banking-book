@@ -4,7 +4,7 @@ Writing can't answer these questions. They need a lawyer or a prototype.
 
 - **Forgetting a person.** Is it enough to delete the key and the outside data? A lawyer must check this in each country.
 - **Taking tax.** May the system take tax by itself after a business gives permission? A lawyer must check this too.
-- **Measuring.** Our first software gave the first speed numbers (chapter 4). Speed with copies on several servers, energy per payment and real prices must still be measured.
+- **Measuring.** Our first software gave the first speed numbers (chapters 4 and 6). Speed with copies in different cities, energy per payment and real prices must still be measured.
 - **AI.** How many real problems does it find, how many false alarms does it give, and what does it cost? Only a test can tell.
 
 ## Sources
