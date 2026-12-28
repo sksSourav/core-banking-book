@@ -1,0 +1,15 @@
+name: I have an idea
+description: A better design, a missing topic or a new example
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "What is your idea?"}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: "Who does it help, and how?"}
+    validations: {required: true}
+  - type: textarea
+    id: risk
+    attributes: {label: "What could go wrong with it?", description: "Every design has a weak side. It is fine if you don't know."}

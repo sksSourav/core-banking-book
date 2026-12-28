@@ -1,0 +1,12 @@
+name: This is not clear
+description: A part that is hard to understand
+labels: [not clear]
+body:
+  - type: input
+    id: where
+    attributes: {label: "Which part?", placeholder: "Chapter 4, History that can't be hidden"}
+    validations: {required: true}
+  - type: textarea
+    id: question
+    attributes: {label: "What did you not understand?"}
+    validations: {required: true}

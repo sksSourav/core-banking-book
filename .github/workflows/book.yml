@@ -1,0 +1,42 @@
+# Makes the PDF. For a proposed change it is a file to look at.
+# After an approved change it becomes the download on the Releases page.
+name: Book
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: book-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y pandoc poppler-utils
+      - run: python3 tools/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: core-banking-book
+          path: Core Banking.pdf
+  release:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: pdf
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: core-banking-book
+      - name: Put the new PDF on the Releases page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mv "Core Banking.pdf" core-banking-book.pdf
+          gh release view latest >/dev/null 2>&1 || gh release create latest --target "$GITHUB_SHA" --title "Core Banking, newest version" --notes "This PDF is made again after every approved change."
+          gh release upload latest core-banking-book.pdf --clobber
