@@ -8,7 +8,7 @@ Almost zero. At scale. Immutable.
 
 A payment is two lines in a book. Writing two lines costs almost nothing, so paying should cost almost nothing. This book shows a design for that, in simple English: first the idea, then the benefits, then how it is built.
 
-**[Download the PDF](../../releases/latest)** or read the chapters here:
+**[Download the PDF](Core%20Banking.pdf)** or read the chapters here:
 
 [Why This Book Exists](chapters/00-why-this-book-exists.md)
 
