@@ -22,5 +22,6 @@
 | Shard | A group of servers that holds some of the accounts |
 | Snapshot | A saved picture of all accounts, for a quick start |
 | SQLite | A small, free database that is one file on the disk |
+| Twolines | The name of this design and its software |
 | Witness | An independent party that keeps and signs fingerprints |
 | Zone map | The list that says where each account lives |

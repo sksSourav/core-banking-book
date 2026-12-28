@@ -6,7 +6,7 @@ Almost zero. At scale. Immutable.
 
 ![The five layers of the system](figures/rings.png)
 
-A payment is two lines in a book. Writing two lines costs almost nothing, so paying should cost almost nothing. This book shows a design for that, in simple English: first the idea, then the benefits, then how it is built.
+A payment is two lines in a book. Writing two lines costs almost nothing, so paying should cost almost nothing. This book shows a design for that, called **Twolines**, in simple English: first the idea, then the benefits, then how it is built.
 
 **[Download the PDF](Core%20Banking.pdf)** or read the chapters here:
 
@@ -68,7 +68,7 @@ Everyone who helped is in [THANKS.md](THANKS.md).
 
 ## The software
 
-The first software is in [core-banking](https://github.com/sksSourav/core-banking). It is for testing, not for real money.
+The software of this book is called Twolines. The code is in [core-banking](https://github.com/sksSourav/core-banking), and you can [try a small demo in your browser](https://skssourav.github.io/Hello-apps/Hello-Core-Banking/). It is for testing, not for real money.
 
 ## License
 

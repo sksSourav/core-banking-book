@@ -2,6 +2,8 @@
 
 The new design has a small center that we trust. Everything else sits in layers around it. The design, the rules and the software are open, so everyone can read them and suggest something better.
 
+The design and its software have a name: **Twolines**, because a payment is two lines in a book. You can [try a small demo in your browser](https://skssourav.github.io/Hello-apps/Hello-Core-Banking/).
+
 ![The five layers. Requests go inward, one layer at a time. Only the core writes.](../figures/rings.png)
 
 ## Five layers

@@ -22,4 +22,4 @@ Writing can't answer these questions. They need a lawyer or a prototype.
 - People without an account, 2025, World Bank: <https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies>
 - The audits of Wirecard, 2024: <https://irishtimes.com/business/2024/04/16/german-watchdog-finds-eys-wirecard-audits-grossly-negligent>
 - The failed move of TSB in 2018: <https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings>
-- The core banking software and its measurements: <https://github.com/sksSourav/core-banking>
+- Twolines, the software of this book, and its measurements: <https://github.com/sksSourav/core-banking>
