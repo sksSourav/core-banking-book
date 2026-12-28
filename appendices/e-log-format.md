@@ -79,3 +79,5 @@ These 24 events are a good start. Version 0.1 of the software uses them. The lev
 | A3010 | A request could not be read |
 | A3011 | The two fee servers do not agree |
 | A3012 | An error inside the program |
+| A3013 | The customer layer can't reach the core, so its orders wait |
+| A3014 | The core refused a mark of the customer layer |

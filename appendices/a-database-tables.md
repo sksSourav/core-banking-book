@@ -21,7 +21,7 @@ The status of an account (open, frozen, closed) comes later, together with freez
 
 ## Layers 2 to 5: SQLite
 
-These tables are a proposal. We tested that SQLite accepts them, that the customer ledger refuses to change, delete or replace a line, and that a fee can't be taken twice for one day. The file is [layers.sql](layers.sql).
+The software now uses the tables for layer 2, with some additions. The other tables are a proposal. We tested that SQLite accepts them, that the customer ledger refuses to change, delete or replace a line, and that a fee can't be taken twice for one day. The file is [layers.sql](layers.sql).
 
 ```sql
 -- Tables for layers 2 to 5. Each layer has its own SQLite file.

@@ -21,7 +21,7 @@ Codes below 5000 move money. Codes from 5000 have amount zero and never change a
 | 5000 | Account opened |
 | 5010 | Account closed |
 | 5100 | Customer linked to account |
-| 5110 | Customer link changed |
+| 5110 | People who may act changed |
 | 5120 | Guardian appointed or replaced |
 | 5130 | Key replaced |
 | 5200 | Freeze started |
