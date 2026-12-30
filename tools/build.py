@@ -185,4 +185,5 @@ def build():
     print("made", PDF)
 
 
-figures() if sys.argv[1:] == ["figures"] else build()
+if __name__ == "__main__":
+    figures() if sys.argv[1:] == ["figures"] else build()

@@ -23,3 +23,4 @@ Writing can't answer these questions. They need a lawyer or a prototype.
 - The audits of Wirecard, 2024: <https://irishtimes.com/business/2024/04/16/german-watchdog-finds-eys-wirecard-audits-grossly-negligent>
 - The failed move of TSB in 2018: <https://www.fca.org.uk/news/press-releases/tsb-fined-48m-operational-resilience-failings>
 - Twolines, the software of this book, and its measurements: <https://github.com/sksSourav/core-banking>
+- Twolines in your browser, a small demo: <https://skssourav.github.io/Hello-apps/Hello-Core-Banking/>
